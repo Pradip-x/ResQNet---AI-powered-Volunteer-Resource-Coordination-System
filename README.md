@@ -1,16 +1,77 @@
-# React + Vite
+# ResQNet — AI-powered Volunteer Resource Coordination System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+ResQNet is a smart platform designed to help NGOs and disaster response teams efficiently coordinate volunteers and resources in real time, even in low-internet conditions.
 
-Currently, two official plugins are available:
+## 🚀 Key Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Intelligent volunteer allocation based on skills and availability  
+- Real-time request and resource tracking  
+- Location-based coordination using map integration  
+- Works in low-connectivity environments (optimized data handling)  
+- Transparent activity logs for accountability  
 
-## React Compiler
+## 🧠 Problem It Solves
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+During emergencies, coordination is often slow and inefficient.  
+ResQNet ensures:
+- Faster response time  
+- Better resource utilization  
+- Reduced chaos during crisis situations  
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Frontend: React + Vite + Tailwind CSS  
+- Backend: Firebase (Firestore, Auth)  
+- Deployment: Vercel  
+
+## 📦 Project Structure
+
+
+src/
+├── components/
+├── pages/
+├── services/
+├── utils/
+└── App.jsx
+
+
+## ⚙️ Setup Instructions
+
+1. Clone the repo  
+
+git clone https://github.com/Pradip-x/ResQNet.git
+
+
+2. Install dependencies  
+
+npm install
+
+
+3. Run locally  
+
+npm run dev
+
+
+## 🔐 Environment Variables
+
+Create a `.env` file:
+
+
+VITE_FIREBASE_API_KEY=your_key
+VITE_FIREBASE_AUTH_DOMAIN=your_domain
+VITE_FIREBASE_PROJECT_ID=your_project_id
+
+
+## 🌐 Live Demo
+
+(Add your Vercel link here after deployment)
+
+## 📌 Future Improvements
+
+- AI-based demand prediction  
+- Offline-first sync system  
+- Mobile app version  
+
+## 👨‍💻 Author
+
+Pradip
