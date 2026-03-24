@@ -56,22 +56,18 @@ npm run dev
 
 Create a `.env` file:
 
-
-VITE_FIREBASE_API_KEY=your_key
-VITE_FIREBASE_AUTH_DOMAIN=your_domain
-VITE_FIREBASE_PROJECT_ID=your_project_id
+Get idea from .envexample file
 
 
 ## 🌐 Live Demo
 
-(Add your Vercel link here after deployment)
+https://res-q-net.vercel.app/
 
 ## 📌 Future Improvements
 
-- AI-based demand prediction  
-- Offline-first sync system  
-- Mobile app version  
+- AI-based demand prediction   
+- Works great in Pc and Mobile.
 
 ## 👨‍💻 Author
 
-Pradip
+Pradip Mandal
