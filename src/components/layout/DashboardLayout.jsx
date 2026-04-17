@@ -5,16 +5,16 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { useNavigate, useLocation } from 'react-router-dom';
 
 const adminLinks = [
-  { label: 'Dashboard', path: '/admin', icon: '📊' },
-  { label: 'Requests', path: '/admin/requests', icon: '📋' },
-  { label: 'Map View', path: '/admin/map', icon: '🗺️' },
-  { label: 'Analytics', path: '/admin/analytics', icon: '📈' },
+  { label: 'Dashboard', path: '/admin', icon: '' },
+  { label: 'Requests', path: '/admin/requests', icon: '' },
+  { label: 'Map View', path: '/admin/map', icon: '' },
+  { label: 'Analytics', path: '/admin/analytics', icon: '' },
 ];
 
 const volunteerLinks = [
-  { label: 'Dashboard', path: '/volunteer', icon: '🏠' },
-  { label: 'Available Tasks', path: '/volunteer/tasks', icon: '✋' },
-  { label: 'My Tasks', path: '/volunteer/my-tasks', icon: '📌' },
+  { label: 'Dashboard', path: '/volunteer', icon: '' },
+  { label: 'Available Tasks', path: '/volunteer/tasks', icon: '' },
+  { label: 'My Tasks', path: '/volunteer/my-tasks', icon: '' },
 ];
 
 export default function DashboardLayout({ children }) {

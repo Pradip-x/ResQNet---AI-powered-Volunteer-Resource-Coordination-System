@@ -9,7 +9,7 @@ export async function runSimulation() {
   const mockRequests = generateMockRequests(10);
   const mockVolunteers = generateMockVolunteers(8);
 
-  await logActivity({ type: 'simulation', message: '🚀 Simulation started — generating mock data...' });
+  await logActivity({ type: 'simulation', message: 'Simulation started — generating mock data...' });
 
   // mock requests in Firestore
   const createdRequests = [];
@@ -29,7 +29,7 @@ export async function runSimulation() {
     }
   }
 
-  await logActivity({ type: 'simulation', message: `📦 Created ${createdRequests.length} requests and ${createdVolunteers.length} volunteers`, isSimulated: true });
+  await logActivity({ type: 'simulation', message: `Created ${createdRequests.length} requests and ${createdVolunteers.length} volunteers`, isSimulated: true });
 
   // Run smart allocation
   const assignments = runSmartAllocation(createdVolunteers, createdRequests);
@@ -38,14 +38,14 @@ export async function runSimulation() {
     await assignVolunteerToRequest(a.requestId, a.volunteerId, a.explanation);
     await logActivity({
       type: 'assignment',
-      message: `🤖 Auto-assigned ${a.volunteerEmail} to "${a.requestTitle}" — ${a.explanation}`,
+      message: `Auto-assigned ${a.volunteerEmail} to "${a.requestTitle}" — ${a.explanation}`,
       requestId: a.requestId,
       userId: a.volunteerId,
       isSimulated: true,
     });
   }
 
-  await logActivity({ type: 'simulation', message: `✅ Simulation complete — ${assignments.length} auto-assignments made`, isSimulated: true });
+  await logActivity({ type: 'simulation', message: `Simulation complete — ${assignments.length} auto-assignments made`, isSimulated: true });
 
   return { requests: createdRequests.length, volunteers: createdVolunteers.length, assignments: assignments.length };
 }
@@ -71,7 +71,7 @@ export async function resetSimulation() {
     await deleteDoc(doc(db, 'activity_logs', d.id));
   }
 
-  await logActivity({ type: 'simulation', message: '✅ Simulation data cleared' });
+  await logActivity({ type: 'simulation', message: 'Simulation data cleared' });
 
   return { deleted: reqSnap.size + userSnap.size + actSnap.size };
 }

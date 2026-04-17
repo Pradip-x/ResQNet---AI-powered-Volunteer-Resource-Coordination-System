@@ -3,12 +3,12 @@ import { subscribeToActivities } from '../services/activityService';
 import GlassCard from './ui/GlassCard';
 
 const typeIcons = {
-  request_created: '📋',
-  task_accepted: '✋',
-  task_completed: '✅',
-  assignment: '🤖',
-  simulation: '🧪',
-  info: 'ℹ️',
+  request_created: '',
+  task_accepted: '',
+  task_completed: '',
+  assignment: '',
+  simulation: '',
+  info: 'ℹ',
 };
 
 export default function ActivityFeed() {

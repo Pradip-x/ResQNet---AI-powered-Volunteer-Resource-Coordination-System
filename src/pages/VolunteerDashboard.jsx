@@ -57,7 +57,7 @@ export default function VolunteerDashboard() {
     setLoadingAction(request.id);
     try {
       await assignVolunteerToRequest(request.id, uid);
-      await logActivity({ type: 'task_accepted', message: `✋ Volunteer accepted task: "${request.title || 'Untitled'}"`, userId: uid, requestId: request.id });
+      await logActivity({ type: 'task_accepted', message: `Volunteer accepted task: "${request.title || 'Untitled'}"`, userId: uid, requestId: request.id });
     } catch (err) {
       console.error('Accept error:', err);
     }
@@ -70,7 +70,7 @@ export default function VolunteerDashboard() {
     try {
       await completeTask(request.id);
       await incrementTasksCompleted(uid);
-      await logActivity({ type: 'task_completed', message: `✅ Task completed: "${request.title || 'Untitled'}"`, userId: uid, requestId: request.id });
+      await logActivity({ type: 'task_completed', message: `Task completed: "${request.title || 'Untitled'}"`, userId: uid, requestId: request.id });
     } catch (err) {
       console.error('Complete error:', err);
     }
@@ -78,9 +78,9 @@ export default function VolunteerDashboard() {
   };
 
   const tabs = [
-    { id: 'available', label: `✋ Available (${availableRequests.length})` },
-    { id: 'my-tasks', label: `📌 My Tasks (${myTasks.length})` },
-    { id: 'feed', label: '📡 Activity Feed' },
+    { id: 'available', label: `Available (${availableRequests.length})` },
+    { id: 'my-tasks', label: `My Tasks (${myTasks.length})` },
+    { id: 'feed', label: 'Activity Feed' },
   ];
 
   return (
