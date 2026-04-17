@@ -56,9 +56,9 @@ export default function AdminDashboard() {
       const assignments = runSmartAllocation(volunteers, requests);
       for (const a of assignments) {
         await assignVolunteerToRequest(a.requestId, a.volunteerId, a.explanation);
-        await logActivity({ type: 'assignment', message: `🤖 Auto-assigned ${a.volunteerEmail} to "${a.requestTitle}" — ${a.explanation}`, requestId: a.requestId, userId: a.volunteerId });
+        await logActivity({ type: 'assignment', message: `Auto-assigned ${a.volunteerEmail} to "${a.requestTitle}" — ${a.explanation}`, requestId: a.requestId, userId: a.volunteerId });
       }
-      await logActivity({ type: 'info', message: `✅ Smart allocation complete — ${assignments.length} assignments made` });
+      await logActivity({ type: 'info', message: `Smart allocation complete — ${assignments.length} assignments made` });
     } catch (err) {
       console.error('Allocation error:', err);
     }
@@ -87,19 +87,19 @@ export default function AdminDashboard() {
   };
 
   const tabs = [
-    { id: 'overview', label: '📊 Overview' },
-    { id: 'requests', label: '📋 Requests' },
-    { id: 'map', label: '🗺️ Map' },
-    { id: 'analytics', label: '📈 Analytics' },
+    { id: 'overview', label: 'Overview' },
+    { id: 'requests', label: 'Requests' },
+    { id: 'map', label: 'Map' },
+    { id: 'analytics', label: 'Analytics' },
   ];
 
   return (
     <div className="space-y-6">
       {/* Header actions */}
       <div className="flex flex-wrap items-center gap-3">
-        <Button onClick={() => setShowCreate(true)}>+ New Request</Button>
-        <Button variant="secondary" onClick={handleSmartAllocation} loading={allocLoading}>🤖 AI Based Smart Allocator</Button>
-        <Button variant="secondary" onClick={handleSimulation} loading={simLoading}>🧪 Simulation Mode</Button>
+        <Button onClick={() => setShowCreate(true)}>New Request</Button>
+        <Button variant="secondary" onClick={handleSmartAllocation} loading={allocLoading}>AI Based Smart Allocator</Button>
+        <Button variant="secondary" onClick={handleSimulation} loading={simLoading}>Simulation Mode</Button>
         <Button variant="danger" size="sm" onClick={handleResetSim} loading={simLoading}>Reset Simulation</Button>
       </div>
 
