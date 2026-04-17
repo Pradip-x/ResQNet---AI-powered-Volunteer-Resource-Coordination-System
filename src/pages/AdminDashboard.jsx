@@ -98,7 +98,7 @@ export default function AdminDashboard() {
       {/* Header actions */}
       <div className="flex flex-wrap items-center gap-3">
         <Button onClick={() => setShowCreate(true)}>New Request</Button>
-        <Button variant="secondary" onClick={handleSmartAllocation} loading={allocLoading}>AI Based Smart Allocator</Button>
+        <Button variant="secondary" onClick={handleSmartAllocation} loading={allocLoading}>Smart Allocator</Button>
         <Button variant="secondary" onClick={handleSimulation} loading={simLoading}>Simulation Mode</Button>
         <Button variant="danger" size="sm" onClick={handleResetSim} loading={simLoading}>Reset Simulation</Button>
       </div>
