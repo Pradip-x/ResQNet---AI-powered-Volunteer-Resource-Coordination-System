@@ -34,6 +34,11 @@ export default function Signup() {
     setLoading(true);
     try {
       const profile = await signup(email, password, role, { skills: selectedSkills });
+      await setDoc(doc(db, "users", profile.uid), {
+      email: email,
+      role: role,
+      skills: selectedSkills
+      });
       navigate(profile?.role === 'admin' ? '/admin' : '/volunteer');
     } catch (err) {
       setError(err.message || 'Signup failed.');
